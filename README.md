@@ -42,13 +42,5 @@ Em comparacao com o CSS tradicional, o Tailwind oferece mais agilidade e padroni
 - Tailwind CSS
 - HTML
 
-## Como executar
 
-1. Instale o Node.js.
-2. Execute npm install.
-3. Execute npm run dev.
-4. Abra o endereco apresentado no terminal.
-
-## Autor
-
-Projeto desenvolvido como atividade academica.
+Projeto desenvolvido para atividade academica.
